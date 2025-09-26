@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A modern, responsive To-Do List application to manage tasks efficiently."
+    />
+    <meta
+      name="keywords"
+      content="to-do list, task manager, productivity, web app"
+    />
+    <meta name="author" content="Victor M. Sáa" />
+    <title>Lista de Tareas</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="todo-container">
+      <div class="container-a">
+        <div class="container-a-top">
+          <h1>Lista de Tareas</h1>
+        </div>
+        <div class="container-a-bottom">
+          <div id="fireworks" class="fireworks"></div>
+          <div class="progress-circle">
+            <svg class="progress-ring" width="12rem" height="12rem">
+              <defs>
+                <linearGradient id="progressGradient">
+                  <stop offset="0%" />
+                  <stop offset="100%" />
+                </linearGradient>
+              </defs>
+              <circle
+                class="progress-ring__circle-bg"
+                cx="6rem"
+                cy="6rem"
+                r="5.4rem"
+              ></circle>
+              <circle
+                class="progress-ring__circle"
+                cx="6rem"
+                cy="6rem"
+                r="5.4rem"
+              ></circle>
+            </svg>
+            <div class="progress-text">
+              <span id="task-count">0/0</span>
+            </div>
+          </div>
+          <div class="motivation-box">
+            <p id="motivation-text">¡Comencemos!</p>
+          </div>
+          <div class="task-input">
+            <input
+              type="text"
+              id="task-input-field"
+              placeholder="Nueva tarea..."
+            />
+          </div>
+          <button class="btn add-btn" onclick="addTask()">
+            <span class="icon">+</span>
+          </button>
+        </div>
+      </div>
+      <div class="container-b">
+        <div class="task-list-wrapper">
+          <div class="filter-buttons">
+            <button class="btn filter-btn" onclick="filterTasks('all')">
+              Todas
+            </button>
+            <button class="btn filter-btn" onclick="filterTasks('pending')">
+              Pendientes
+            </button>
+            <button class="btn filter-btn" onclick="filterTasks('completed')">
+              Completadas
+            </button>
+          </div>
+          <ul id="task-list"></ul>
+        </div>
+      </div>
+    </div>
+    <div id="fireworks" class="fireworks"></div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
